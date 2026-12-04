@@ -35,12 +35,21 @@
   }
   
   [data-theme="pastel"] {
-    --bg: hsla(101, 95%, 37%, 0.878);
+    --bg: #f7f7fb;
     --card: #ffffff;
     --text: #444;
     --muted: #777;
     --accent: #ffb6c1;
     --op: #ff8da1;
+  }
+
+  [data-theme="gradient"] {
+    --bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --card: rgba(255, 255, 255, 0.1);
+    --text: #fff;
+    --muted: rgba(255, 255, 255, 0.7);
+    --accent: #fff;
+    --op: rgba(255, 255, 255, 0.9);
   }
   
   * { box-sizing: border-box }
