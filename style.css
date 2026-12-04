@@ -35,7 +35,7 @@
   }
   
   [data-theme="pastel"] {
-    --bg: #fff7fa;
+    --bg: hsla(101, 95%, 37%, 0.878);
     --card: #ffffff;
     --text: #444;
     --muted: #777;
